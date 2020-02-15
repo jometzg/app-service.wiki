@@ -5,3 +5,5 @@ Azure app services (web apps) have for a long time had an access restriction fea
 If you want to know the actual IP address of an app service that is issuing a request, go in Kudu of the app service and open a CMD prompt:
 `curl https://api.apify.org?format=json`
 This will then return the senders IP address.
+Unfortunately, diagnostic logs don't appear to report blocked requests for a destination web app.
+
